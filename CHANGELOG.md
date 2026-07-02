@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.0.1
+
+- Added documentation for the current GATT attribute API.
+
 ## 5.0.0
 
 - restored password-only sealing key derivation so sealed sensors can be unlocked before the serial number is readable
